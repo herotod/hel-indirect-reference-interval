@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.egg-info/
+.venv/
+venv/
+hel_results/
+hel_batch_results/
+*.log
